@@ -80,4 +80,4 @@ Your journal should have your writing in it discussing any topic, thoughts, and/
 
 ### Example
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fjfpenn.com%2Fjournal-pentecost%2F&psig=AOvVaw3VE_XSfo4mCM085Ct7igF3&ust=1653600381549000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCMCxlIfM-_cCFQAAAAAdAAAAABAJ)
+![This is a journal](https://www.google.com/url?sa=i&url=https%3A%2F%2Fjfpenn.com%2Fjournal-pentecost%2F&psig=AOvVaw3VE_XSfo4mCM085Ct7igF3&ust=1653600381549000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCMCxlIfM-_cCFQAAAAAdAAAAABAJ)
