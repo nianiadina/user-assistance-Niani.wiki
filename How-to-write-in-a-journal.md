@@ -1,55 +1,83 @@
-###Summary
+### Summary
 
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
+_This guide will describe the ways you can write in a journal._
 
 
-###Detailed Overview
+### Detailed Overview
 
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+Writing in a journal can assist you in documenting your thoughts and feelings. You can have a niche journal for something such as a diet, or write about your daily activities. This guide will describe how to pick out a book for journal writing, when to write in your journal, and how to pick a topic to write about. 
 
 ### Example
 
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+Walking into a bookstore to purchase a book specifically for journaling can motivate you to write in your journal.
 
-Task topic:
+### Task topic: How to pick out a book for journal writing.
 
 ### Summary
 
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+This section will provide options on how to pick out a book for journal writing.
 
 ### Prerequisites
 
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+Find out if you would like to custom make your journal by purchasing from an inexpensive store or a bookstore that has books specifically for journaling.The journal can be purchased in person or online. 
 
 ### Steps
 
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+* Decide if you want to purchase journal online or in person.
+* Go to store to purchase journal or website to order.
 
 ### Result
 
-_In this section provide information on the expected result, once the user performs the steps of the task._
+You should now have a journal or journals of your choice that is ready to write in.
 
 ### Example
 
-_In this section example on performing the steps to achieve the expected result._
+Deciding to purchase a blue journal that I found on Amazon.com, I ordered the journal and after receiving it, I am now ready to write in it.
 
-
-
-Reference topic:
-
-## Reference
+### Task Topic: When to write in your journal
 
 ### Summary
 
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
+This section will provide options on the time and place of when to write in your journal.
 
-### <Freestyle Heading>
+### Prerequisites
+
+Schedule a time/times that work for you to write in your journal.
+
+### Steps
+
+* Decide what time/times work for you to write in your journal
+* Decide where you would like to write in your journal
+
+### Result
 
 
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+You should have a time/times and place/places where you are writing in your journal.
+
+### Example
+
+At 6am every day, I write in my journal while I am in my bedroom. I may also write in my journal again at 6pm in my living room on some days.
+
+### Task Topic: How to pick a topic to write about.
+
+### Summary
+
+This section will assist you on picking a topic to write about in your journal.
+
+### Prerequisites
+ 
+Brainstorm any topic that you want to write about. Think about what feels most urgent for you and write about in your journal. Know that you can write about anything that you want.
 
 
+### Steps
 
+* Decide what you want to write in your journal
+* Pick one topic or all topics and begin writing
 
+### Result
 
+Your journal should have your writing in it discussing any topic, thoughts, and/or feelings.
 
+### Example
+
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fjfpenn.com%2Fjournal-pentecost%2F&psig=AOvVaw3VE_XSfo4mCM085Ct7igF3&ust=1653600381549000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCMCxlIfM-_cCFQAAAAAdAAAAABAJ)
